@@ -69,7 +69,7 @@ Figures:
 - Save it as `featured.png`, then run `python tools/darkfigs.py`.
 
 Free PDFs: when the University of Augsburg repository (OPUS) holds a paper's full text, the paper gets a
-"Free PDF" link and a `citation_pdf_url` tag for Google Scholar. Nothing to do by hand: `tools/opus.py` matches
+"PDF" link and a `citation_pdf_url` tag for Google Scholar. Nothing to do by hand: `tools/opus.py` matches
 OPUS entries to papers by DOI (arXiv id for preprints) and writes `data/opus.json` every night.
 
 Every paper by the author should be on the site. ORCID has been incomplete before, so also check arXiv

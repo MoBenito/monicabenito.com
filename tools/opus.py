@@ -8,7 +8,7 @@ OPUS (the XML export of OPUS itself is closed to the public). Each entry has an 
 library holds the full text, a link to a free PDF (usually the journal's own version, made available under the
 publisher's terms, a CC licence or German secondary-publication law).
 
-data/opus.json maps a paper's folder name to its OPUS page and PDF; the site shows a "Free PDF" link and gives
+data/opus.json maps a paper's folder name to its OPUS page and PDF; the site shows a "PDF" link and gives
 Google Scholar the PDF (citation_pdf_url). Papers are matched by DOI, or by arXiv id for preprints. Run nightly by
 .github/workflows/publications.yml.
 """
