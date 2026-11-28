@@ -207,6 +207,15 @@ article > .authors, article > .cite, article > .links { margin: .15rem 0; }
 .links { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .55rem !important; }
 .links a { font: 500 .8rem var(--display); text-decoration: none; padding: .15rem .7rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .links a:hover { background: var(--accent); color: var(--bg); }
+/* phones: all badges (Journal, PDF, arXiv, BibTeX, RIS, Cited by) on one line down to 360px */
+@media (max-width: 480px) {
+  .links { gap: .25rem; }
+  .links a { font-size: .72rem; padding: .15rem .42rem; }
+  .tile { padding: .8rem; }
+}
+@media (max-width: 400px) {
+  .wrap { padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+}
 
 /* CV timeline: icon on the line; date above the entry on phones, in a left column on wide screens.
    With JavaScript it starts "folded": only the station selected in the circuit is shown, without the line. */
