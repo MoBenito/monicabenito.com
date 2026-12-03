@@ -1,13 +1,13 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
       "count": 512,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
-      "count": 49,
+      "count": 50,
       "openalex": "W4388524770"
     },
     "closed-form-generators-for-perturbative-transformations-in-static-and-periodical": {
@@ -51,7 +51,7 @@
       "openalex": "W2942833205"
     },
     "floquet-engineering-of-long-range-p-wave-superconductivity": {
-      "count": 100,
+      "count": 101,
       "openalex": "W2051832479"
     },
     "floquet-majorana-fermions-in-superconducting-quantum-dots": {
