@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 514,
+      "count": 515,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
