@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 515,
+      "count": 517,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
@@ -27,7 +27,7 @@
       "openalex": "W2335203336"
     },
     "electric-field-control-and-noise-protection-of-the-flopping-mode-spin-qubit": {
-      "count": 75,
+      "count": 77,
       "openalex": "W2974898393"
     },
     "electrical-readout-of-spins-in-the-absence-of-spin-blockade": {
@@ -47,7 +47,7 @@
       "openalex": "W7163063232"
     },
     "flopping-mode-electric-dipole-spin-resonance": {
-      "count": 63,
+      "count": 64,
       "openalex": "W2942833205"
     },
     "floquet-engineering-of-long-range-p-wave-superconductivity": {
@@ -67,7 +67,7 @@
       "openalex": "W2516305293"
     },
     "hole-spin-qubits": {
-      "count": 56,
+      "count": 57,
       "openalex": "W3208208980"
     },
     "hybrid-superconductor-semiconductor-systems-for-quantum-technology": {
@@ -75,7 +75,7 @@
       "openalex": "W3024866997"
     },
     "input-output-theory-for-spin-photon-coupling-in-si-double-quantum-dots": {
-      "count": 126,
+      "count": 128,
       "openalex": "W2763972235"
     },
     "lindblad-theory-of-linear-response-susceptibility-and-dispersive-readout-in-mini": {
@@ -95,7 +95,7 @@
       "openalex": "W4414856859"
     },
     "optimized-cavity-mediated-dispersive-two-qubit-gates-between-spin-qubits": {
-      "count": 99,
+      "count": 101,
       "openalex": "W2915696440"
     },
     "polarimetry-with-spins-in-the-solid-state": {
@@ -115,7 +115,7 @@
       "openalex": "W4416243645"
     },
     "squeezed-hole-spin-qubits-in-ge-quantum-dots-with-ultrafast-gates-at-low-power": {
-      "count": 101,
+      "count": 102,
       "openalex": "W3151290787"
     },
     "sympt-a-comprehensive-tool-for-automating-effective-hamiltonian-derivations": {
