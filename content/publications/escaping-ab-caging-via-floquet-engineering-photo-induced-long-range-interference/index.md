@@ -1,10 +1,12 @@
 ---
-title: "Escaping AB caging via Floquet engineering: photo-induced long-range interference in an all-band-flat model"
-date: "2025-11-25"
+title: "Escaping AB caging via Floquet engineering: Drive-induced long-range interference in an all-band-flat model"
+date: "2026-12-05"
 authors:
   - "Aamna Ahmed"
   - "Mónica Benito"
   - "Beatriz Pérez-González"
+journal: "Physical Review Research"
+doi: "10.1103/fwl3-s8f5"
 arxiv: "2511.20255"
 research:
   - "topological-matter"
