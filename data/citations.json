@@ -1,13 +1,13 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
       "count": 517,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
-      "count": 50,
+      "count": 51,
       "openalex": "W4388524770"
     },
     "closed-form-generators-for-perturbative-transformations-in-static-and-periodical": {
@@ -123,11 +123,11 @@
       "openalex": "W4405434069"
     },
     "topological-instabilities-in-ac-driven-bosonic-systems": {
-      "count": 49,
+      "count": 48,
       "openalex": "W2210302631"
     },
     "topologically-enforced-bifurcations-in-superconducting-circuits": {
-      "count": 33,
+      "count": 32,
       "openalex": "W2557034593"
     },
     "transport-shot-noise-and-topology-in-ac-driven-dimer-arrays": {
