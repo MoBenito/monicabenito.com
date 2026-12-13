@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 526,
+      "count": 527,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
@@ -11,7 +11,7 @@
       "openalex": "W4388524770"
     },
     "closed-form-generators-for-perturbative-transformations-in-static-and-periodical": {
-      "count": 5,
+      "count": 7,
       "openalex": "W4404571079"
     },
     "degenerate-parametric-oscillation-in-quantum-membrane-optomechanics": {
@@ -95,7 +95,7 @@
       "openalex": "W4414856859"
     },
     "optimized-cavity-mediated-dispersive-two-qubit-gates-between-spin-qubits": {
-      "count": 102,
+      "count": 103,
       "openalex": "W2915696440"
     },
     "polarimetry-with-spins-in-the-solid-state": {
