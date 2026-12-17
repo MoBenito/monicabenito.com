@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
       "count": 527,
@@ -115,7 +115,7 @@
       "openalex": "W4416243645"
     },
     "squeezed-hole-spin-qubits-in-ge-quantum-dots-with-ultrafast-gates-at-low-power": {
-      "count": 108,
+      "count": 109,
       "openalex": "W3151290787"
     },
     "sympt-a-comprehensive-tool-for-automating-effective-hamiltonian-derivations": {
