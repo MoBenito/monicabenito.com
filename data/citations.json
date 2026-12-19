@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 527,
+      "count": 529,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
@@ -27,7 +27,7 @@
       "openalex": "W2335203336"
     },
     "electric-field-control-and-noise-protection-of-the-flopping-mode-spin-qubit": {
-      "count": 79,
+      "count": 80,
       "openalex": "W2974898393"
     },
     "electrical-readout-of-spins-in-the-absence-of-spin-blockade": {
@@ -47,11 +47,11 @@
       "openalex": "W7163063232"
     },
     "flopping-mode-electric-dipole-spin-resonance": {
-      "count": 66,
+      "count": 68,
       "openalex": "W2942833205"
     },
     "floquet-engineering-of-long-range-p-wave-superconductivity": {
-      "count": 101,
+      "count": 102,
       "openalex": "W2051832479"
     },
     "floquet-majorana-fermions-in-superconducting-quantum-dots": {
@@ -75,7 +75,7 @@
       "openalex": "W3024866997"
     },
     "input-output-theory-for-spin-photon-coupling-in-si-double-quantum-dots": {
-      "count": 128,
+      "count": 129,
       "openalex": "W2763972235"
     },
     "lindblad-theory-of-linear-response-susceptibility-and-dispersive-readout-in-mini": {
@@ -95,7 +95,7 @@
       "openalex": "W4414856859"
     },
     "optimized-cavity-mediated-dispersive-two-qubit-gates-between-spin-qubits": {
-      "count": 103,
+      "count": 104,
       "openalex": "W2915696440"
     },
     "polarimetry-with-spins-in-the-solid-state": {
@@ -127,7 +127,7 @@
       "openalex": "W2210302631"
     },
     "topologically-enforced-bifurcations-in-superconducting-circuits": {
-      "count": 32,
+      "count": 33,
       "openalex": "W2557034593"
     },
     "transport-shot-noise-and-topology-in-ac-driven-dimer-arrays": {
