@@ -1,13 +1,13 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 529,
+      "count": 532,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
-      "count": 52,
+      "count": 54,
       "openalex": "W4388524770"
     },
     "closed-form-generators-for-perturbative-transformations-in-static-and-periodical": {
