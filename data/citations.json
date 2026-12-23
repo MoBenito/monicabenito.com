@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 534,
+      "count": 535,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
@@ -43,7 +43,7 @@
       "openalex": "W4416771181"
     },
     "fast-coherent-control-of-a-charge-qubit-on-solid-neon-with-a-spin-qubit-compatib": {
-      "count": 1,
+      "count": 2,
       "openalex": "W7163063232"
     },
     "flopping-mode-electric-dipole-spin-resonance": {
@@ -71,7 +71,7 @@
       "openalex": "W3208208980"
     },
     "hybrid-superconductor-semiconductor-systems-for-quantum-technology": {
-      "count": 38,
+      "count": 39,
       "openalex": "W3024866997"
     },
     "input-output-theory-for-spin-photon-coupling-in-si-double-quantum-dots": {
