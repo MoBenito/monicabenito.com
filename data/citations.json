@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
-      "count": 536,
+      "count": 537,
       "openalex": "W2761331534"
     },
     "blueprint-for-quantum-computing-with-electrons-in-helium": {
@@ -119,7 +119,7 @@
       "openalex": "W3151290787"
     },
     "sympt-a-comprehensive-tool-for-automating-effective-hamiltonian-derivations": {
-      "count": 5,
+      "count": 6,
       "openalex": "W4405434069"
     },
     "topological-instabilities-in-ac-driven-bosonic-systems": {
