@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "papers": {
     "a-coherent-spin-photon-interface-in-silicon": {
       "count": 537,
@@ -15,7 +15,7 @@
       "openalex": "W4404571079"
     },
     "degenerate-parametric-oscillation-in-quantum-membrane-optomechanics": {
-      "count": 35,
+      "count": 36,
       "openalex": "W1793257536"
     },
     "dissipative-long-range-entanglement-generation-between-electronic-spins": {
